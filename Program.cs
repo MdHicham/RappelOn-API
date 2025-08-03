@@ -1,8 +1,10 @@
+using RappelonApi;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Ajout des services nécessaires
 builder.Services.AddControllers();
-builder.Services.AddScoped<EmailProcessor>();
+builder.Services.AddScoped<RappelonApi.EmailProcessor>();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 

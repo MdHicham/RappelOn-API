@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using System.Threading.Tasks;
+using RappelonApi;
 
 namespace RappelonApi.Controllers
 {
@@ -7,10 +8,10 @@ namespace RappelonApi.Controllers
     [Route("api/[controller]")]
     public class EmailController : ControllerBase
     {
-        private readonly EmailProcessor _processor;
+        private readonly RappelonApi.EmailProcessor _processor;
 
         // Inject EmailProcessor via constructor
-        public EmailController(EmailProcessor processor)
+        public EmailController(RappelonApi.EmailProcessor processor)
         {
             _processor = processor;
         }
